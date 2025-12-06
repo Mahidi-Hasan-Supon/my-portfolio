@@ -13,7 +13,7 @@ const Hero = () => {
 
           <div className="flex gap-3 items-center">
             <a
-              href="/public/resume.pdf"
+              href="https://drive.google.com/uc?export=download&id=1s-cmOIA91Hkq6gao-zZ8HH7ECqQILeJ5"
               target="_blank"
               rel="noreferrer"
               className="bg-indigo-600 px-5 py-3 rounded font-medium hover:bg-indigo-500"
