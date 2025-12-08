@@ -1,6 +1,6 @@
 
 import Project1 from "../assets/homehero.png";
-import warmpaws from '../assets/warm.PNG'
+import warmpaws from '../assets/project2.PNG'
 
 const projects = [
   {

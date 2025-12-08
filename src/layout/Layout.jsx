@@ -8,6 +8,7 @@ import Experience from "../compunents/Experience";
 import Projects from "../compunents/Projects";
 import Contact from "../compunents/Contact";
 import Footer from "../compunents/Footer";
+import { Outlet } from "react-router";
 
 const Layout = () => {
   return (

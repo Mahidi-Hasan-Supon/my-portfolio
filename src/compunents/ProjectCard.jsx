@@ -11,13 +11,16 @@ const ProjectCard = ({ project }) => {
         <p className="text-gray-400 mt-2 line-clamp-2">{project.description}</p>
         <div className="mt-4 flex justify-between items-center">
           <div className="flex gap-2 text-sm text-gray-300">
-            {project.tech.slice(0, 3).map((t) => (
+            {/* {project.live.slice(0, 2).map((t) => (
               <span key={t} className="bg-gray-700 px-2 py-1 rounded">{t}</span>
-            ))}
+            ))} */}
+              <div className="mt-4">
+             <p><strong>Live link:</strong> <a href={project.live} target="_blank" rel="noreferrer" className="text-indigo-400">live</a></p>
+           </div>
           </div>
-          <Link to={`/projects/${project.id}`} className="text-indigo-400 hover:underline">
+          {/* <Link to={`/projects/${project.id}`} className="text-indigo-400 hover:underline">
             View Details
-          </Link>
+          </Link> */}
         </div>
       </div>
     </div>

@@ -5,7 +5,9 @@ import App from './App.jsx'
 import { createBrowserRouter } from "react-router";
 import { RouterProvider } from "react-router/dom";
 import Layout from './layout/Layout.jsx';
-import ProjectDetail from "./compunents/ProjectDetail";
+import ProjectDetail from './compunents/ProjectDetail.jsx';
+
+
 
 
 
@@ -16,8 +18,8 @@ const router = createBrowserRouter([
     element: <Layout></Layout>,
     children:[
       {
-        path:'/projects/:id',
-        element: <ProjectDetail />,
+        path:'projects/:id',
+        Component:ProjectDetail,
       }
     ]
   },
